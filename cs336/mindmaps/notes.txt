@@ -1,1 +1,66 @@
+Algorithms & interviews
+
+1. Interview Prep: DSA + google.com · interview_prep.pdf (64 pp)
+The NeetCode 150 grouped into 18 patterns, plus the full "what happens when you type google.com" answer.
+- Part 1, DSA: Arrays & Hashing · Two Pointers · Sliding Window · Stack · Binary Search · Linked List · Trees · Tries · Heap · Backtracking · Graphs · Advanced Graphs · 1-D DP · 2-D DP · Greedy · Intervals · Math & Geometry · Bit Manipulation · cheat sheet · flashcards
+- Part 2, google.com: Browser · DNS · Packets · TCP + TLS · Certificates · HTTP · Google's edge · Backend · Rendering · the 60-second answer · flashcards
+- There are also split copies: dsa_only.pdf (42 pp) has just Part 1 and google_com_only.pdf (23 pp) has just Part 2.
+
+2. CLRS: Introduction to Algorithms · clrs_sketchbook.pdf (23 pp)
+The core of the textbook, plus how interviews test it and where it shows up in real systems.
+- Foundations & Big-O · Divide & Conquer · Quicksort · Heaps · Sorting limits & selection · Hash tables · BSTs & red-black trees · Dynamic programming · Greedy · Amortized analysis & union-find · BFS/DFS/topological sort · Spanning trees & shortest paths · Max flow · NP-completeness
+- Interview Q&A · CLRS in production · Beyond CLRS (Bloom filters, HyperLogLog, consistent hashing) · cheat sheet · flashcards
+
+Security & networking
+
+3. Cryptography & Security · crypto_security_sketchbook.pdf (20 pp)
+From the basic building blocks up to a security design interview round.
+- Threat modeling · Symmetric ciphers & modes · Hashes & MACs · RSA/Diffie-Hellman/elliptic curves · Signatures & certificates · Keys & password storage · TLS 1.3/SSH/Signal · Login & permissions (OAuth, passkeys) · Web security · Systems & network security · Real attacks & post-quantum crypto
+- Interview Q&A · Design round (login + secrets system) · How the security industry works · cheat sheet · flashcards
+
+4. Networking (Peterson & Davie, bottom-up) · networking_sketchbook.pdf (21 pp)
+Climbs the network stack in the book's order, then covers debugging and datacenter networking.
+- Latency & bandwidth · Encoding & error checks · Reliable links (sliding windows) · Ethernet & Wi-Fi · Switching · IP addressing · Routing · BGP/IPv6/SDN · TCP/UDP/QUIC · Congestion control · Data formats & QoS · DNS/HTTP/CDNs
+- Interview Q&A · Debugging toolkit · Datacenter, cloud & AI-cluster networks · cheat sheet · flashcards
+
+5. System Design · sys_design.pdf (17 pp), print_ready/system_design.pdf (26 pp)
+System design prep with ML infra examples.
+- Scaling & latency · Consistency (CAP, ACID) · Databases · Caching · Load balancers & rate limiting · APIs & messaging · Batch vs stream · Fault tolerance & tracing · Architecture patterns · Low-level design problems · cheat sheet · flashcards · reading list
+
+Hardware & systems
+
+6. MIT 6.004 Computation Structures · print_ready/mit6004.pdf (26 pp)
+A companion to the MIT course, from logic gates up to the OS.
+- Course map · Information · Digital abstraction & CMOS · Combinational logic · Sequential logic & FSMs · Performance · ISA, assembly, compilers & stacks · Building the Beta · Caches & pipelining · Virtual memory & OS · Devices, concurrency & parallelism · cheat sheet · flashcards
+- ⚠ mit_notes.pdf is only 1 page, so it looks like a broken export. Use the print_ready version.
+
+7. Hardware & Systems · hw_sys.pdf (19 pp), print_ready/hw_systems.pdf (27 pp)
+An EE-undergrad hardware refresher, re-drawn for ML infra.
+- Memory cells (SRAM/DRAM/HBM/Flash) · Memory hierarchy & latency numbers · Caches · Virtual memory · Inside a CPU core · Parallelism · Number formats · Roofline performance model · Buses & interconnects · Storage & OS I/O · cheat sheet · flashcards
+
+8. CPU vs GPU vs TPU · gpu_tpu_notes.pdf (14 pp), print_ready/cpu_gpu_tpu.pdf (19 pp)
+A field guide to the three chips in every ML infra conversation.
+- Design philosophies · CPU · GPU (threads + tensor cores) · TPU (systolic arrays + compiler) · Head-to-head · One matmul three ways · Who does what in an ML job · Other accelerators · cheat sheet · flashcards
+
+ML
+
+9. ML Prereqs · ml_prereqs.pdf (15 pp)
+The math and fundamentals you need before the ML books.
+- Linear algebra & calculus · Probability & statistics · ML basics · Deep learning & PyTorch · Hardware basics · cheat sheet · flashcards
+
+10. 3Blue1Brown Neural Nets · 3B1B_nn_notes.pdf (21 pp)
+All 8 videos as sketches, from neurons to how LLMs store facts.
+- What is a neural network · Gradient descent · Backprop (intuition) · Backprop (calculus) · LLMs briefly · Transformers · Attention step by step · How LLMs store facts · GPT-3 cheat sheet · flashcards
+
+11. Stanford CS336: LLMs from scratch · CS336_notes.pdf (28 pp)
+Build an LLM end to end: tokenize, train, scale, serve, align.
+- Overview · Tokenization (BPE) · Compute & memory accounting · Transformer architecture · Training & optimization · GPUs, Triton & FlashAttention · Parallelism · Scaling laws · Inference · Data · Alignment (SFT/RLHF/DPO/GRPO) · Evaluation · cheat sheet · flashcards
+
+12. ML Infra Optimization · ml_infra.pdf (20 pp), print_ready/ml_infra.pdf (27 pp)
+Making training and serving fast, with TinyLlama as the running example.
+- Anatomy of a training step · Back-of-envelope math · Input pipeline · GCS + gcsfuse · Checkpointing · Single-chip speedups · Distributed training · Serving · Profiling · Reliability & goodput · tuning checklist · flashcards
+
+Suggested study order
+
+Prereqs → 3B1B → CS336 → ML Infra for ML, MIT 6.004 → Hardware → CPU/GPU/TPU for hardware, and DSA → CLRS → Networking → Crypto → System Design for interviews.
 
